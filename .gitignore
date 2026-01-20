@@ -1,0 +1,7 @@
+Filtered & split datasets/
+Kaggle data/
+unused graphs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+desktop.ini
